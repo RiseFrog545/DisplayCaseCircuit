@@ -15,7 +15,10 @@ I wanted some familiarity using SPICE to simulate a circuit I designed, as well 
 
 This project combines embedded programming with analog circuit design.
 
-There are a few things I would improve/add to this project. I could see wireless comms being something I add, you can use serial communication to potentially turn on a system of display cases. I would also add hardware debouncing, and better control over turn on/off on the software side. 
+There are a few things I would improve/add to this project. I could see wireless comms being something I add, you can use serial communication to potentially turn on a system of 
+display cases. I would also add hardware debouncing, and better control over turn on/off on the software side. 
+
+I am thinking of converting this to bare metal embedded C and making it better that way, I am more comfortable with bare metal than using libraries. 
 
 ![Here's a video](https://github.com/user-attachments/assets/ea43dbbf-5963-471d-a7c7-eb0c0c4db3d6)
 
