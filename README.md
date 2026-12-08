@@ -17,7 +17,7 @@ This project combines embedded programming with analog circuit design.
 
 There are a few things I would improve/add to this project. I could see wireless comms being something I add, you can use serial communication to potentially turn on a system of display cases. I would also add hardware debouncing, and better control over turn on/off on the software side. 
 
-There's a video of it functioning in Assets/DisplayCaseCircuit.mp4  
+![Here's a video](https://github.com/user-attachments/assets/ea43dbbf-5963-471d-a7c7-eb0c0c4db3d6)
 
 ![LED strips lit using circuit](https://github.com/user-attachments/assets/77028f57-3529-4e2e-b72c-921ee4c20350)\
 *LED strips lit using the circuit*
@@ -27,3 +27,4 @@ There's a video of it functioning in Assets/DisplayCaseCircuit.mp4
 
 ![Schematic simulated in SPICE](https://github.com/user-attachments/assets/bf279ad7-8491-4eb9-993d-15fada4d6ef1)\
 *SPICE Schematic with simulated values*
+
