@@ -6,7 +6,9 @@ Current mirror circuit, uses FQP30N06 N-channel MOSFETs to match current over tw
 
 C programming uses STM32 HAL libraries, GPIO takes input from a switch which causes the PWM to fade in from 0 to 99. You can press a button to switch the duty cycle until it turns off; then back up to max. 
 
-The Current Mirror and degenerative resistor values were selected based on off the shelf parts to get as much forward current over the LED-strips as possible without going over the parts maximum rating. The circuit is being powered by a 5V supply from the microcontroller, the maximum safe value for each halved LED strips to go is ~150mA, this setup is capable of pushing 130mA mirrored over both LED strips.
+The Current Mirror and degeneration resistor values were selected based on off-the-shelf parts to get as much forward current over the LED-strips as possible without going over the parts maximum rating. The circuit is being powered by a 5V supply from the microcontroller, the maximum safe value for LED strip is ~150mA, this setup pushes 130mA mirrored over both LED strips when simulated. I chose 22 ohms on the master transistor, and 1 on each of the mirrored transistors. These values were picked via iterating in SPICE with resistor values I had on hand.
+
+
 
 ## Motivation
 I wanted some familiarity using SPICE to simulate a circuit I designed, as well as experience in analog circuit design, so I decided to make a circuit to drive a display case's LEDs using a microcontroller.
