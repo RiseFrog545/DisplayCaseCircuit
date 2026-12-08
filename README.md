@@ -22,4 +22,5 @@ LED strips lit using the circuit
 ![Underside soldering on perfboard](https://github.com/user-attachments/assets/bdb61e92-b99a-4696-8f44-ba5159b9a741)
 Underside soldering on perfboard
 ![Schematic simulated in SPICE](https://github.com/user-attachments/assets/bf279ad7-8491-4eb9-993d-15fada4d6ef1)
-Schematic with simulated values 
+
+SPICE Schematic with simulated values 
